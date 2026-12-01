@@ -4,7 +4,7 @@
 
 # <p align="center">
   <img src="https://glx-tools.de/wp-content/uploads/2026/08/glx-fotos-logo.png" width="100">
-</p> GLX Fotos
+</p> GLX Studio
 
 ### Ein Windows-Programm für Fotos, Bilder, Videos, PDFs, Drucken und Scannen
 
@@ -23,9 +23,9 @@
 
 ## ⬇️ Download
 
-👉 **[GLX Fotos herunterladen (EXE)](https://glx-tools.de/?glxftp_dl=Programme%2FV-Windows-Anwendungen%2FGLX-Fotos%2Fmain%2FGLX%20Fotos.exe)** – lade das vollständige Windows-Setup direkt vom GLX-Tools-Server herunter.
+👉 **[GLX Studio herunterladen (EXE)](https://glx-tools.de/?glxftp_dl=Programme%2FV-Windows-Anwendungen%2FGLX-Fotos%2Fmain%2FGLX%20Fotos.exe)** – lade das vollständige Windows-Setup direkt vom GLX-Tools-Server herunter.
 
-📁 [GLX-Fotos-Downloadordner öffnen](https://glx-tools.de/dateien/Programme/V-Windows-Anwendungen/GLX-Fotos/main/) – alle Dateien im Downloadverzeichnis anzeigen.
+📁 [GLX-Studio-Downloadordner öffnen](https://glx-tools.de/dateien/Programme/V-Windows-Anwendungen/GLX-Fotos/main/) – alle Dateien im Downloadverzeichnis anzeigen.
 
 ## 📸 Überblick & Screenshots
 
@@ -71,7 +71,7 @@ Deine Fotos und Dokumente bleiben auf deinem Rechner. Du musst keine privaten Bi
 
 ## 🧹 Doppelte Fotos am Bildinhalt erkennen
 
-GLX Fotos vergleicht den tatsächlichen Bildinhalt und nicht nur Dateinamen. So findet es auch Duplikate, wenn dasselbe Foto als iPhone-HEIC und JPEG oder als Original und kleinere WhatsApp-Fassung vorliegt.
+GLX Studio vergleicht den tatsächlichen Bildinhalt und nicht nur Dateinamen. So findet es auch Duplikate, wenn dasselbe Foto als iPhone-HEIC und JPEG oder als Original und kleinere WhatsApp-Fassung vorliegt.
 
 - Einen oder mehrere Ordner auswählen – auch Netzlaufwerke und externe Festplatten.
 - Jede Gruppe mit Vorschaubild prüfen. Du siehst, welche Datei bleiben soll, warum sie vorgeschlagen wird und wie viel Speicherplatz frei werden könnte.
@@ -82,13 +82,13 @@ GLX Fotos vergleicht den tatsächlichen Bildinhalt und nicht nur Dateinamen. So 
 ### Nichts wird ohne deine Bestätigung entfernt
 
 - Dateien werden nur nach deiner Bestätigung entfernt und in den Windows-Papierkorb verschoben – auch auf USB-Sticks und externen Festplatten.
-- Auf Netzlaufwerken kommen die Dateien in einen Ordner namens **_GLX-Fotos-entfernt** neben deinen Bildern.
+- Auf Netzlaufwerken kommen die Dateien in einen Ordner namens **_GLX-Studio-entfernt** neben deinen Bildern.
 - Kein Bearbeitungswerkzeug überschreibt ein Original. Umgewandelte, freigestellte, vergrößerte und zugeschnittene Bilder werden immer als neue Dateien gespeichert.
 
 ## 📱 iPhone und Android
 
 - HEIC-Fotos vom iPhone nach JPEG oder PNG umwandeln; das Aufnahmedatum bleibt erhalten.
-- GLX Fotos erkennt Live Photos. Das dazugehörige kurze Video wird niemals als zu löschendes Fotoduplikat behandelt.
+- GLX Studio erkennt Live Photos. Das dazugehörige kurze Video wird niemals als zu löschendes Fotoduplikat behandelt.
 - iPhone oder Android-Handy per Kabel anschließen und Fotos importieren.
 - Dateien, die bereits auf dem PC liegen, werden übersprungen. Auf dem Handy wird nichts verändert oder gelöscht.
 
@@ -111,7 +111,7 @@ Die Vorschau nutzt die verfügbare Arbeitsfläche. Mit **Einpassen** siehst du j
 
 ## ✨ Bilder mit einem Klick verbessern
 
-Klicke auf **Verbessern**. GLX Fotos prüft das Bild auf mögliche Probleme, zum Beispiel:
+Klicke auf **Verbessern**. GLX Studio prüft das Bild auf mögliche Probleme, zum Beispiel:
 
 - Flauer Kontrast, Unter- oder Überbelichtung
 - Farbstich und blasse Farben
@@ -122,7 +122,7 @@ Klicke auf **Verbessern**. GLX Fotos prüft das Bild auf mögliche Probleme, zum
 
 Jede vorgeschlagene Korrektur kannst du ein- oder ausschalten und in ihrer Stärke einstellen. Eine Trennlinie in der Vorschau zeigt Vorher und Nachher.
 
-Die KI-Verarbeitung kleiner oder verpixelter Bilder läuft auf deinem PC. Gute Fotos bleiben gut: Kräftige Farben und dunkle Bilder werden nicht automatisch blass gerechnet. Gibt es nichts Sinnvolles zu verbessern, sagt GLX Fotos das ehrlich.
+Die KI-Verarbeitung kleiner oder verpixelter Bilder läuft auf deinem PC. Gute Fotos bleiben gut: Kräftige Farben und dunkle Bilder werden nicht automatisch blass gerechnet. Gibt es nichts Sinnvolles zu verbessern, sagt GLX Studio das ehrlich.
 
 ## 🎨 Bildbearbeitung – vertraute Werkzeuge, übersichtlich angeordnet
 
@@ -153,7 +153,7 @@ PDFs, Bilder, Word-, Excel-, PowerPoint- und Textdateien öffnen. Mehrseitige PD
 - Hinzugefügte Elemente auswählen, verschieben, vergrößern oder verkleinern, umfärben und löschen. Linien rasten bei 0°, 45° und 90° ein; Fanglinien helfen beim Ausrichten.
 - Einen ausgewählten Bereich als Bild in die Zwischenablage kopieren.
 - Als PDF oder Bild speichern.
-- Über das Windows-Druckfenster drucken. GLX Fotos kann einen eigenen Standarddrucker verwenden, ohne den Windows-Standarddrucker zu ändern.
+- Über das Windows-Druckfenster drucken. GLX Studio kann einen eigenen Standarddrucker verwenden, ohne den Windows-Standarddrucker zu ändern.
 - Vom Flachbett oder aus dem Dokumenteneinzug scannen, Seite für Seite oder am Stück, mit Papierformat und Fortschrittsanzeige. Viele Netzwerk-Scanner funktionieren ohne separate Treiberinstallation.
 - Word-Dokumente behalten ihr ursprüngliches Layout, wenn Microsoft Office oder LibreOffice installiert ist. Andernfalls werden sie vereinfacht dargestellt.
 
@@ -165,9 +165,9 @@ Lautstärke anpassen oder Ton stummschalten. MP4- und MOV-Videos werden in Sekun
 
 ## 🧰 Praktisch im Alltag
 
-- Dateien per Doppelklick öffnen, wenn du GLX Fotos als Windows-Standard-App auswählst: Bilder öffnen sich im Editor, PDFs und Dokumente unter **Drucken & Dokumente**, Videos im Videowerkzeug.
-- Ist GLX Fotos bereits geöffnet, wird die Datei an das vorhandene Fenster übergeben.
-- GLX Fotos ändert Windows-Standard-Apps niemals von selbst.
+- Dateien per Doppelklick öffnen, wenn du GLX Studio als Windows-Standard-App auswählst: Bilder öffnen sich im Editor, PDFs und Dokumente unter **Drucken & Dokumente**, Videos im Videowerkzeug.
+- Ist GLX Studio bereits geöffnet, wird die Datei an das vorhandene Fenster übergeben.
+- GLX Studio ändert Windows-Standard-Apps niemals von selbst.
 - Zwölf Designs zur Auswahl: GLX Neon, Dunkel, Hell, Schwarz, Ozean, Wald, Abendrot, Rubin, Sand, Lavendel, Silbermuschel und Hoher Kontrast.
 - Deutsche und englische Oberfläche, ohne Neustart umschaltbar.
 - Eingebaute Hilfe mit Themenliste und Suche, auch ohne Internet.
@@ -199,9 +199,9 @@ So kannst du die Ergebnisse vor dem Kauf mit deinen eigenen Fotos prüfen.
 
 Damit Word-Dokumente exakt im ursprünglichen Layout dargestellt werden, muss Microsoft Office oder LibreOffice installiert sein.
 
-## 🔗 Mehr über GLX Fotos
+## 🔗 Mehr über GLX Studio
 
-👉 **[GLX Fotos auf Dreamworld GLX Tools](https://glx-tools.de/product/glx-fotos/)** – Produktinformationen und Kaufmöglichkeiten.
+👉 **[GLX Studio auf Dreamworld GLX Tools](https://glx-tools.de/product/glx-fotos/)** – Produktinformationen und Kaufmöglichkeiten.
 
 ---
 
