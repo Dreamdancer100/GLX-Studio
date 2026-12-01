@@ -3,7 +3,7 @@
 <div align="center">
 
 # <p align="center">
-  <img src="https://glx-tools.de/wp-content/uploads/2026/08/glx-fotos-logo.png" width="100">
+  <img src="https://glx-tools.de/?glx_wz=2026%2F08%2Fshop-logo-768x768.png&v=7.0" width="100">
 </p> GLX Studio
 
 ### Ein Windows-Programm für Fotos, Bilder, Videos, PDFs, Drucken und Scannen
@@ -23,9 +23,9 @@
 
 ## ⬇️ Download
 
-👉 **[GLX Studio herunterladen (EXE)](https://glx-tools.de/?glxftp_dl=Programme%2FV-Windows-Anwendungen%2FGLX-Fotos%2Fmain%2FGLX%20Fotos.exe)** – lade das vollständige Windows-Setup direkt vom GLX-Tools-Server herunter.
+👉 **[GLX Studio herunterladen (EXE)](https://glx-tools.de/?glxftp_dl=Programme%2FWindows-Anwendungen%2FGLX-Studio%2Fmain%2FGLX%20Studio.exe)** – lade das vollständige Windows-Setup direkt vom GLX-Tools-Server herunter.
 
-📁 [GLX-Studio-Downloadordner öffnen](https://glx-tools.de/dateien/Programme/V-Windows-Anwendungen/GLX-Fotos/main/) – alle Dateien im Downloadverzeichnis anzeigen.
+📁 [GLX-Studio-Downloadordner öffnen](https://glx-tools.de/dateien/Programme/Windows-Anwendungen/GLX-Studio/main/) – alle Dateien im Downloadverzeichnis anzeigen.
 
 ## 📸 Überblick & Screenshots
 
@@ -201,7 +201,7 @@ Damit Word-Dokumente exakt im ursprünglichen Layout dargestellt werden, muss Mi
 
 ## 🔗 Mehr über GLX Studio
 
-👉 **[GLX Studio auf Dreamworld GLX Tools](https://glx-tools.de/product/glx-fotos/)** – Produktinformationen und Kaufmöglichkeiten.
+👉 **[GLX Studio auf Dreamworld GLX Tools](https://glx-tools.de/product/glx-studio/)** – Produktinformationen und Kaufmöglichkeiten.
 
 ---
 
