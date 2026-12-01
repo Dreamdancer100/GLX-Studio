@@ -4,7 +4,7 @@
 
 # <p align="center">
   <img src="https://glx-tools.de/wp-content/uploads/2026/08/glx-fotos-logo.png" width="100">
-</p> GLX Fotos
+</p> GLX Studio
 
 ### One Windows app for photos, images, videos, PDFs, printing and scanning
 
