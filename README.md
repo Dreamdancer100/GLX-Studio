@@ -191,6 +191,133 @@ The free mode also lets you try the main tools with your own files:
 
 This lets you check the results on your own photos before purchasing a licence.
 
+<!-- glx-inhalt:start -->
+## 🔍 What's inside
+
+Everything here is taken from the program itself (as of GLX Studio 1.4.5).
+
+### 🗂️ The areas at a glance
+
+| Tab | What it is for |
+|---|---|
+| **Search** | Choose folders (several at once, also network drives and external disks), include subfolders and videos |
+| **Result** | Duplicate groups (**Identical** by SHA-256, **Similar** by image content), suggestion which file to keep, with the reason |
+| **HEIC** | Convert iPhone photos to **JPEG** and/or **PNG**, originals stay untouched |
+| **Live Photos** | Photo and its short video are recognised as a pair and never deleted against each other |
+| **Videos** | Show only duplicate videos |
+| **Damaged** | Broken or partly transferred images, never suggested for deletion automatically |
+| **Cut out** | Remove backgrounds with AI, place the subject on a new background |
+| **Enlarge** | Upscale images classically or with AI |
+| **Edit** | Image editor modelled on classic Paint, plus one-click **Improve** |
+| **Video** | Trim videos, change the volume |
+| **Print & more** | View, edit, print and scan PDFs and documents |
+| **Office** | Edit Word and Excel files inside the GLX window |
+| **Help** | 46 help topics with a search box at the top right, plus a guided tour (🧭) |
+
+On top of that there are the **Photo Explorer**, **slideshow**, **3D viewer** and **interactive PDF forms** as views in the same window.
+
+### 🤖 AI features (run entirely on your PC)
+
+| Feature | AI model | What it does |
+|---|---|---|
+| Cut out, fast | IS-Net / U²-Net | "Precise on the main subject" or "Takes attached parts along" |
+| Cut out, precise | BiRefNet (two variants) | Finer edges, also in both variants |
+| Click on subjects | MobileSAM | One click adds or removes an object; keep and remove brushes |
+| Cut-out variants 1–4 | Main model + MobileSAM | From "only the main subject" to "everything except the background" |
+| Enlarge with AI | Real-ESRGAN (×4) | Brings out detail in hair, lettering and edges; fast classic enlargement as an alternative |
+| Improve | own image check + Real-ESRGAN | Detects problems and suggests corrections |
+| Text recognition (OCR) | Tesseract, German and English | Makes scanned PDFs searchable and selectable |
+
+Graphics and logos on a plain background are cut out using the border colour, so no light fringe is left behind.
+
+### ✨ Improve – the 8 corrections
+
+Contrast and brightness · Remove colour cast · Stronger colours · Sharpen · Remove noise · Smooth edges (compression blocks) · Remove red eyes · Re-render with AI (for small or pixelated images)
+
+### 🎨 Image editor "Edit"
+
+- **17 tools:** free-form select, select, eraser, fill with colour, pick colour (eyedropper), magnifier, pencil, brush, airbrush, text, line, curve, rectangle, polygon, ellipse, rounded rectangle, more shapes
+- **17 more shapes:** triangle, right triangle, diamond, pentagon, hexagon, arrows in all four directions, stars with 4, 5 and 6 points, speech bubbles (rectangular, oval, cloud), heart, lightning
+- **6 brush types:** brush, oil brush, crayon, marker, natural pencil, watercolour brush – plus 8 brush tips (round, square, two calligraphy tips)
+- **Left mouse button** paints with the foreground colour, **right** with the background colour – just like classic Paint
+- **Image menu:** flip, rotate, stretch/skew, invert colours, image size; crop to selection
+- **Colours:** palette with 10 basic colours and 6 greys, eyedropper, last 5 colours (kept after a restart), own colour picker with HEX and RGB
+- New image in pixels or as **A5, A4, A3** (portrait/landscape) at **150, 300 or 600 dpi**, grid, rulers, multi-step undo
+
+### 📄 Print & more – PDF tools
+
+<details>
+<summary><b>Show all 22 tools and the menus</b></summary>
+
+**Tools:** view and scroll · select and copy text · select and move additions · write text · freehand drawing · text marker · rectangle · ellipse · line · arrow · cover (white-out) · highlight · underline · strike through · pin a note · stamp · text box with frame · cloud · polygon · measure distance · measure area · place image on page
+
+**11 stamps:** Checked, Done, Approved, Rejected, Confidential, Draft, Important, Copy, Paid, Date, Custom text
+
+**File menu:** open, open from GLX Cloud, blank A4 page, new text, scan, save, save as, save to GLX Cloud, selected pages as PDF, export as image, each page as its own PDF, merge PDFs, text recognition (OCR), save as searchable PDF, document properties, print
+
+**Pages menu:** rotate left/right, duplicate, move forward/back, reverse order, open page in "Edit", edit text, select all, delete selected
+
+**Insert menu:** place image or PDF on a page, blank A4 page, pages from a file, scan and insert after, text, signature, header and footer with page numbers and watermark, note, stamp
+
+**View menu:** page width, whole page, 100 %, search (Ctrl+F), continuous, single page, two pages side by side, full-screen reading mode
+
+</details>
+
+- **Interactive PDFs:** fill in form fields, check boxes and drop-down lists and save into the same file, click links
+- **Scanning:** via Windows (WIA) or **driver-free over the network (eSCL/AirScan)** – flatbed or feeder, paper size, page by page or in one go
+- **Printing:** own default printer for GLX Studio, the Windows default printer stays unchanged
+- **E-mails:** show the attachments of an opened e-mail and take them into the document
+
+### 📝 Office
+
+Open and edit Word and Excel files in the GLX window and **save them in the same format**: **DOC, DOCX, RTF, XLSX, XLS, CSV**. Several documents as tabs, new, save as, print – in the chosen design.
+
+### 🎬 Video
+
+- Set start and end with handles on a timeline, fine-tune with the arrow keys, "Check start", "Check end" and **loop**
+- Change the volume or mute the sound
+- Cut MP4 and MOV without re-encoding; otherwise save as **MP4 (H.264), AVI (MPEG-4) or MPEG (MPEG-2)** in **Small (up to 720p), Medium (up to 1080p) or Original**
+- Automatically uses the fastest encoder (graphics card, Intel, Windows or processor)
+
+### 🖼️ Photo Explorer and slideshow
+
+- All images of a folder in full screen, browse with arrows, zoom with mouse wheel and slider, gallery with size slider, **Edit** button
+- **Slideshow** in true full screen: display time 1–60 seconds, transitions **fade, slide, Ken Burns, blur, flip, random** or none, transition length, order, repeat, subfolders, fit/fill, background music
+
+### 🧊 3D viewer
+
+View, rotate and zoom models: **GLB, GLTF, OBJ (with MTL), STL, FBX, 3MF, PLY, DAE**.
+
+### 📁 Supported formats
+
+| Type | Formats |
+|---|---|
+| Read images | JPG, JPEG, PNG, GIF, BMP, WebP, AVIF, TIF, TIFF, HEIC, HEIF, DNG, ICO |
+| Save images | PNG, JPEG, WebP, TIFF, GIF, BMP, ICO, PDF |
+| Videos | MP4, MOV, M4V, 3GP, AVI, MKV, WebM |
+| PDF | PDF (including forms) |
+| Word processing | DOCX, DOC, DOCM, DOTX, RTF, ODT, WPD |
+| Spreadsheets | XLSX, XLS, XLSM, ODS, CSV |
+| Presentations | PPTX, PPT, ODP |
+| Text | TXT, MD, LOG, INI, JSON, XML, HTML, HTM |
+| E-mail and more | EML, MSG, MBOX, VCF (contacts), ICS (appointments), EPUB, XPS, OXPS |
+| 3D | GLB, GLTF, OBJ, STL, FBX, 3MF, PLY, DAE |
+| Icons | ICO with 16 to 256 pixels, Store graphics as PNG in 71, 150 and 300 pixels |
+
+### ☁️ GLX Cloud
+
+Connect to your **GLX Cloud** and open files directly in **Edit**, **Print & more** and **Office**, then save them back – with folder tree, thumbnails and a prompt if the file has been changed in the cloud in the meantime.
+
+### 🌈 Designs and languages
+
+- **12 designs:** GLX Neon, Dark, Light, Black (OLED), Ocean, Forest, Sunset, Ruby, Sand, Lavender, Silbermuschel, High contrast – they also apply to Office, Photo Explorer and the 3D viewer
+- **2 languages:** German and English, switchable without a restart
+- One-click updates (the bell 🔔 shows when a new version is available)
+
+<!-- glx-inhalt:end -->
+
+---
+
 ## 🧩 Requirements
 
 - Windows 10 or Windows 11 (64-bit)
