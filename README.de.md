@@ -205,6 +205,20 @@ Damit Word-Dokumente exakt im ursprünglichen Layout dargestellt werden, muss Mi
 
 ---
 
+<!-- glx-family:start -->
+## 🧭 Die GLX Programmfamilie
+
+GLX Studio gehört zu diesen GLX Programmgruppen:
+
+**Fotos & Discs** · [Gruppe anzeigen](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-photo&type=repositories)
+- [GLX Burn](https://github.com/Dreamdancer100/GLX-Burn) – Brennen, ISO, bootfähige USB-Sticks und Medien umwandeln
+- [GLX Photo Manager](https://github.com/Dreamdancer100/GLX-Photo-Manager-Nextcloud-App-) – Nextcloud-App, die Fotosammlungen ordnet und aufräumt
+
+🔎 [Alle GLX Programme auf GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
+<!-- glx-family:end -->
+
+---
+
 ## 📄 Lizenz
 
 Proprietäre Software. © Dreamworld GLX Tools – alle Rechte vorbehalten.
