@@ -339,7 +339,6 @@ GLX Studio belongs to these GLX program groups:
 
 **Photos & discs** · [show group](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-photo&type=repositories)
 - [GLX Burn](https://github.com/Dreamdancer100/GLX-Burn) – disc burning, ISO tools, bootable USB and media conversion
-- [GLX Photo Manager](https://github.com/Dreamdancer100/GLX-Photo-Manager-Nextcloud-App-) – Nextcloud app that sorts and cleans up photo collections
 
 🔎 [All GLX programs on GitHub](https://github.com/search?q=user%3ADreamdancer100+topic%3Aglx-tools&type=repositories)
 <!-- glx-family:end -->
